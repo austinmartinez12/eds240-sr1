@@ -1,67 +1,69 @@
 ---
 title: "Pre-course self reflection (SR #1)"
-author: "Your name"
+author: "Austin Martinez"
 date: 2026-01-09
 ---
 
-::: {.callout-note}
+::: callout-note
 *For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR1-precourse.html>*
 :::
 
-## Outline your learning goals & plan: 
+## Outline your learning goals & plan:
 
-  - [ ] **1. Which learning goals from the syllabus are you most excited about?** 
+-   [ ] **1. Which learning goals from the syllabus are you most excited about?**
 
-   Your answer here
+I am exited to identify which types of visualizations are most appropriate for my data and my audience. I think this is the most important part of data science because there is no point of doing all the work if no one can understand what it means.
 
-  - [ ] **2. What do you hope to get out of this class?**
+-   [ ] **2. What do you hope to get out of this class?**
 
-   Your answer here
+I hope to strengthen my ability to convey my results with visualizations. I wanna be able to learn how to make my data consumable for everyone.
 
-  - [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
+-   [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
 
-   Your answer here 
+My number 1 thing I struggle with is procrastination. I usually procrastinate too much and end up having to rush through my work. When I rush my work I am unable to learn as much and miss out on techniques that will be valuable in the future. To over come this I make a list of all the assignments I have to for each week and I go to the library and try to crank out as much as I can before I go home.
 
 ## (Optional) Help me get to know you better!
 
-  - [ ] **1. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?** 
+-   [ ] **1. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?**
 
-    Your answer here 
+    I recently finished my undergraduate degree in Biology: Ecology and Environmental science from CSU, Dominguez Hills. While I was their I did a lot of spacial and data science research.
 
-  - [ ] **2. If you have a particular career goal in mind, how does this course apply to your future career, if at all?**
+-   [ ] **2. If you have a particular career goal in mind, how does this course apply to your future career, if at all?**
 
-    Your answer here 
+    In the future I want to be a data scientist or a GIS analyst. These jobs require me to be able to produce useful and easy to understand visuals. If I am unable to convey my results, then I won't be useful to a company.
 
-  - [ ] **3. What do you wish your instructors knew about you, but don't?**
+-   [ ] **3. What do you wish your instructors knew about you, but don't?**
 
-    Your answer here 
+    I like to go fishing.
 
-  - [ ] **4. What kinds of assignments, skills, or behaviors have you felt most comfortable with / enjoy from past classes? Why do you enjoy them?**
+-   [ ] **4. What kinds of assignments, skills, or behaviors have you felt most comfortable with / enjoy from past classes? Why do you enjoy them?**
 
-    Your answer here 
+    I felt comfortable working with spacial data. Since I have a background in it, it is easier to conceptualize what I have to do. I also really enjoy making maps.
 
-  - [ ] **5. How confident do you feel in your data visualization skills? Why?**
+-   [ ] **5. How confident do you feel in your data visualization skills? Why?**
 
-  Your answer here 
+    To be honest I am pretty confident in my data visualization skills because I have a lot of experience in it and have done lots of research in the past. I still feel like I can improve though.
 
-  - [ ] **6. How confident do you feel in your coding skills (primarily R, but feel free to elaborate on any of the languages you’ve used)? Why?** 
+-   [ ] **6. How confident do you feel in your coding skills (primarily R, but feel free to elaborate on any of the languages you’ve used)? Why?**
 
-    Your answer here 
+    I am very confident in R. I have coded in R for 4 years and have used it for a variety of things. I worked in 4 different research labs all in which I used R in.
 
-  - [ ] **7. What have you struggled with in the past in other graduate-level courses? Why?**
+-   [ ] **7. What have you struggled with in the past in other graduate-level courses? Why?**
 
-    Your answer here 
+    I struggled with staying on top of my work. Lots of big assignments tend to always be due at the same time. If I don't stay on top of all my assignments then they stack up really fast.
 
-  - [ ] **8. Of the courses you’re taking this quarter, which do you expect to be the most challenging? Most demanding?**
+-   [ ] **8. Of the courses you’re taking this quarter, which do you expect to be the most challenging? Most demanding?**
 
-    Your answer here 
+    I expect EDS 241 Environmental Policy Evaluation to be the most demanding this quarter because it's barely week one and I already had a quiz today on over 60 pages worth of content. I hate reading and I feel like I will not enjoy this portion of the class, especially since there's gonna be a weekly reading quiz on copious amounts of reading pages on top of all my other work.
 
-  - [ ] **9. What responsibilities do you have outside of school, and how do you want to balance them?**
+-   [ ] **9. What responsibilities do you have outside of school, and how do you want to balance them?**
 
-    Your answer here 
+    Luckily, outside of class I don't have much responsibilies, so I am able to focus on my school.
 
-  - [ ] **10. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?** 
+-   [ ] **10. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?**
 
-    Your answer here 
+    I really love camping, fishing, and hiking realistically the only thing I'm probably gonna be able to do with this quarter is hiking and fishing because it's something I can do in just a couple hours. Camping will take to much time that I need for my studies. I plan to incorporate these activities over the weekend when I have time.
 
-  - [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?** 
+-   [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?**
+
+    I really enjoyed watching the new Jujutsu Kaisen movie. I have been looking forward to it for a while.
